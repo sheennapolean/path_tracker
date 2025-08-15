@@ -1,0 +1,47 @@
+[0.701s] Invoking command in '/root/ros2_ws/src/path_tracker': PYTHONPATH=/root/ros2_ws/src/path_tracker/build/path_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/src/path_tracker/install/path_tracker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/path_tracker build --build-base /root/ros2_ws/src/path_tracker/build/path_tracker/build install --record /root/ros2_ws/src/path_tracker/build/path_tracker/install.log --single-version-externally-managed install_data
+[0.875s] running egg_info
+[0.875s] creating build/path_tracker/path_tracker.egg-info
+[0.875s] writing build/path_tracker/path_tracker.egg-info/PKG-INFO
+[0.876s] writing dependency_links to build/path_tracker/path_tracker.egg-info/dependency_links.txt
+[0.876s] writing entry points to build/path_tracker/path_tracker.egg-info/entry_points.txt
+[0.876s] writing requirements to build/path_tracker/path_tracker.egg-info/requires.txt
+[0.876s] writing top-level names to build/path_tracker/path_tracker.egg-info/top_level.txt
+[0.876s] writing manifest file 'build/path_tracker/path_tracker.egg-info/SOURCES.txt'
+[0.878s] reading manifest file 'build/path_tracker/path_tracker.egg-info/SOURCES.txt'
+[0.878s] writing manifest file 'build/path_tracker/path_tracker.egg-info/SOURCES.txt'
+[0.879s] running build
+[0.879s] running build_py
+[0.879s] creating /root/ros2_ws/src/path_tracker/build/path_tracker/build
+[0.879s] creating /root/ros2_ws/src/path_tracker/build/path_tracker/build/lib
+[0.879s] creating /root/ros2_ws/src/path_tracker/build/path_tracker/build/lib/path_tracker
+[0.879s] copying path_tracker/__init__.py -> /root/ros2_ws/src/path_tracker/build/path_tracker/build/lib/path_tracker
+[0.880s] running install
+[0.880s] running install_lib
+[0.881s] creating /root/ros2_ws/src/path_tracker/install/path_tracker/lib/python3.10/site-packages/path_tracker
+[0.881s] copying /root/ros2_ws/src/path_tracker/build/path_tracker/build/lib/path_tracker/__init__.py -> /root/ros2_ws/src/path_tracker/install/path_tracker/lib/python3.10/site-packages/path_tracker
+[0.882s] byte-compiling /root/ros2_ws/src/path_tracker/install/path_tracker/lib/python3.10/site-packages/path_tracker/__init__.py to __init__.cpython-310.pyc
+[0.882s] running install_data
+[0.882s] creating /root/ros2_ws/src/path_tracker/install/path_tracker/share/ament_index
+[0.882s] creating /root/ros2_ws/src/path_tracker/install/path_tracker/share/ament_index/resource_index
+[0.883s] creating /root/ros2_ws/src/path_tracker/install/path_tracker/share/ament_index/resource_index/packages
+[0.883s] copying resource/path_tracker -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/ament_index/resource_index/packages
+[0.883s] copying package.xml -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker
+[0.883s] creating /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/launch
+[0.883s] copying launch/launch.py -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/launch
+[0.884s] creating /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+[0.884s] copying urdf/robot_core.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+[0.884s] copying urdf/inertial_macros.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+[0.884s] copying urdf/face.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+[0.885s] copying urdf/robot.urdf.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+[0.885s] copying urdf/robot.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+[0.885s] copying urdf/ros2_control.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+[0.885s] copying urdf/depth_camera.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+[0.885s] copying urdf/gazebo_control.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+[0.885s] copying urdf/lidar.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+[0.885s] copying urdf/camera.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+[0.885s] copying launch/rviz_launch.py -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/launch
+[0.885s] running install_egg_info
+[0.887s] Copying build/path_tracker/path_tracker.egg-info to /root/ros2_ws/src/path_tracker/install/path_tracker/lib/python3.10/site-packages/path_tracker-0.0.0-py3.10.egg-info
+[0.888s] running install_scripts
+[0.904s] writing list of installed files to '/root/ros2_ws/src/path_tracker/build/path_tracker/install.log'
+[0.932s] Invoked command in '/root/ros2_ws/src/path_tracker' returned '0': PYTHONPATH=/root/ros2_ws/src/path_tracker/build/path_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/src/path_tracker/install/path_tracker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/path_tracker build --build-base /root/ros2_ws/src/path_tracker/build/path_tracker/build install --record /root/ros2_ws/src/path_tracker/build/path_tracker/install.log --single-version-externally-managed install_data

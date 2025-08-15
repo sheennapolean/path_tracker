@@ -1,0 +1,45 @@
+running egg_info
+creating build/path_tracker/path_tracker.egg-info
+writing build/path_tracker/path_tracker.egg-info/PKG-INFO
+writing dependency_links to build/path_tracker/path_tracker.egg-info/dependency_links.txt
+writing entry points to build/path_tracker/path_tracker.egg-info/entry_points.txt
+writing requirements to build/path_tracker/path_tracker.egg-info/requires.txt
+writing top-level names to build/path_tracker/path_tracker.egg-info/top_level.txt
+writing manifest file 'build/path_tracker/path_tracker.egg-info/SOURCES.txt'
+reading manifest file 'build/path_tracker/path_tracker.egg-info/SOURCES.txt'
+writing manifest file 'build/path_tracker/path_tracker.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /root/ros2_ws/src/path_tracker/build/path_tracker/build
+creating /root/ros2_ws/src/path_tracker/build/path_tracker/build/lib
+creating /root/ros2_ws/src/path_tracker/build/path_tracker/build/lib/path_tracker
+copying path_tracker/__init__.py -> /root/ros2_ws/src/path_tracker/build/path_tracker/build/lib/path_tracker
+running install
+running install_lib
+creating /root/ros2_ws/src/path_tracker/install/path_tracker/lib/python3.10/site-packages/path_tracker
+copying /root/ros2_ws/src/path_tracker/build/path_tracker/build/lib/path_tracker/__init__.py -> /root/ros2_ws/src/path_tracker/install/path_tracker/lib/python3.10/site-packages/path_tracker
+byte-compiling /root/ros2_ws/src/path_tracker/install/path_tracker/lib/python3.10/site-packages/path_tracker/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /root/ros2_ws/src/path_tracker/install/path_tracker/share/ament_index
+creating /root/ros2_ws/src/path_tracker/install/path_tracker/share/ament_index/resource_index
+creating /root/ros2_ws/src/path_tracker/install/path_tracker/share/ament_index/resource_index/packages
+copying resource/path_tracker -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/ament_index/resource_index/packages
+copying package.xml -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker
+creating /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/launch
+copying launch/launch.py -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/launch
+creating /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+copying urdf/robot_core.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+copying urdf/inertial_macros.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+copying urdf/face.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+copying urdf/robot.urdf.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+copying urdf/robot.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+copying urdf/ros2_control.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+copying urdf/depth_camera.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+copying urdf/gazebo_control.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+copying urdf/lidar.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+copying urdf/camera.xacro -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/urdf
+copying launch/rviz_launch.py -> /root/ros2_ws/src/path_tracker/install/path_tracker/share/path_tracker/launch
+running install_egg_info
+Copying build/path_tracker/path_tracker.egg-info to /root/ros2_ws/src/path_tracker/install/path_tracker/lib/python3.10/site-packages/path_tracker-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/root/ros2_ws/src/path_tracker/build/path_tracker/install.log'
