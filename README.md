@@ -48,6 +48,9 @@ source install/setup.bash
 
 Running the Node
 
+
+ros2 launch path_tracker lauch.py
+
 Launch your robot and ensure the following topics are available:
 
 /odom → Odometry of the robot
@@ -58,7 +61,7 @@ Launch your robot and ensure the following topics are available:
 
 Run the node:
 
-ros2 launch path_tracker lauch.py
+ros2 run path_tracker follow_path
 
 
 
@@ -76,7 +79,7 @@ After adding enough waypoints, the robot will automatically follow the smoothed 
 
 Parameters
 
-required_waypoints (int, default=2): Minimum waypoints before smoothing
+required_waypoints (int, default=5): Minimum waypoints before smoothing
 
 num_points (int, default=200): Number of points in the smooth path
 
